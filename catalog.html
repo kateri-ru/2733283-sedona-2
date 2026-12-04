@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+  <head>
+    <meta charset="utf-8">
+    <title>HTML Academy: Седона</title>
+  </head>
+
+  <body>
+    <header class="page-header">
+      <nav class="navigation">
+        <ul class="navigation-list">
+          <li class="navigation-item">
+            <a class="navigation-logo" href="https://index.html">
+              <img class="sedona_logo" src="logo.svg" alt="Логотип города Седона">
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://main.html">Главная</a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://about_sedona.html">О Седоне</a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link navigation-current" href="https://catalog_hotels.html">Гостиницы</a>
+          </li>
+        </ul>
+        <ul class="navigation-user">
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">
+              <span class="visually-hidden">Поиск</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">
+              <span class="visually-hidden">Избранное</span>
+              <span class="favorites-hotels">12</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="booking.html">Хочу сюда!</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main-inner">
+      <header class="inner-header">
+        <h1 class="inner-header-title">Гостиницы Седоны</h1>
+        <ul class="breadcrumbs">
+          <li class="breadcrumbs-item">
+            <a class="breadcrumbs-link" href="index.html">
+              <span class="visually-hidden">Главная</span>
+            </a>
+          </li>
+          <li class="breadcrumbs-item">
+            <a class="breadcrumbs-link">Гостиницы</a>
+          </li>
+        </ul>
+      </header>
+      <section class="filters">
+        <h2 class="visually-hidden">Фильтры</h2>
+        <form class="filters-form" action="https://echo.htmlacademy.ru/" method="get">
+          <fieldset class="filters-group">
+            <legend class="filters-title">Инфраструктура:</legend>
+            <ul class="filters-list">
+              <li class="filters-item">
+                <label class="filters-checkbox" for="pool">
+                  <input class="filters-input" type="checkbox" name="pool" id="pool" checked>
+                  Бассейн
+                </label>
+              </li>
+              <li>
+                <label class="filters-checkbox" for="parking">
+                  <input class="filters-input" type="checkbox" name="parking" id="parking" checked>
+                  Парковка
+                </label>
+              </li>
+              <li>
+                <label class="filters-checkbox" for="wifi">
+                  <input class="filters-input" type="checkbox" name="wifi" id="wifi">
+                  Wi-Fi
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+          <fieldset class="filters-group">
+            <legend class="filters-title">Тип жилья:</legend>
+            <ul class="filters-list">
+              <li class="filters-item">
+                <label class="filters-radio" for="hotels">
+                  <input class="filters-input" type="radio" name="type-accommodation" id="hotels" value="hotels"
+                    checked>
+                  Гостиницы
+                </label>
+              </li>
+              <li class="filters-item">
+                <label class="filters-radio" for="motel">
+                  <input class="filters-input" type="radio" name="type-accommodation" id="motel" value="motel">
+                  Мотель
+                </label>
+              </li>
+              <li class="filters-item">
+                <label class="filters-radio" for="apartments">
+                  <input class="filters-input" type="radio" name="type-accommodation" id="apartments"
+                    value="apartments">
+                  Апартаменты
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+          <fieldset class="filters-group">
+            <legend class="filters-title">Стоимость, ₽:</legend>
+            <ul class="filters-price-list">
+              <li class="filters-item">
+                <label class="filters-price-label" for="min-price">
+                  <input class="filters-input" type="text" name="min-price" id="min-price" value="0">
+                  От
+                </label>
+              </li>
+              <li class="filters-item">
+                <label class="filters-price-label" for="max-price">
+                  <input class="filters-input" type="text" name="max-price" id="max-price" value="9000">
+                  До
+                </label>
+              </li>
+            </ul>
+          </fieldset>
+          <button class="button filters-button" type="submit">Применить</button>
+          <button class="button filters-button" type="reset">Сбросить</button>
+        </form>
+      </section>
+      <section class="catalog">
+        <h2 class="catalog-title">Найдено гостиниц: 38</h2>
+        <select class="catalog-select" aria-label="Сортировка">
+          <option value="cheap">Сначала дешёвые</option>
+          <option value="expensive">Сначала дорогие</option>
+          <option value="popular">Сначала популярные</option>
+        </select>
+        <ul class="catalog-list catalog-view">
+          <li class="catalog-item">
+            <a class="catalog-link" href="#">
+              <span class="visually-hidden">Показать карточками</span>
+            </a>
+          </li>
+          <li class="catalog-item">
+            <a class="catalog-link" href="#">
+              <span class="visually-hidden">Показать по одной</span>
+            </a>
+          </li>
+          <li class="catalog-item">
+            <a class="catalog-link" href="#">
+              <span class="visually-hidden">Показать списком</span>
+            </a>
+          </li>
+        </ul>
+        <ul class="catalog-list catalog-results">
+          <li class="catalog-item">
+            <a class="catalog-card" href="#" tabindex="-1">
+              <img class="card-hotel-img" src="catalog-1.jpg" alt="Гостиница Amara Resort & Spa">
+            </a>
+            <a class="catalog-card" href="#">
+              <h3 class="catalog-card-title">Amara Resort & Spa</h3>
+            </a>
+            <p class="type-accommodation">Гостиница</p>
+            <p class="price">От 4000 ₽</p>
+            <a class="catalog-card-more" href="#">Подробнее</a>
+            <button class="button favorites-hotels-button" type="button">В избранное</button>
+            <p class="stars">
+              <span class="visually-hidden">4 звезды</span>
+            </p>
+            <p class="rating">Рейтинг: 8,5</p>
+          </li>
+          <li class="catalog-item">
+            <a class="catalog-card" href="#" tabindex="-1">
+              <img class="card-hotel-img" src="catalog-2.jpg" alt="Гостиница Villas at Poco Diablo">
+            </a>
+            <a class="catalog-card" href="#">
+              <h3 class="catalog-card-title">Villas at Poco Diablo</h3>
+            </a>
+            <p class="type-accommodation">Гостиница</p>
+            <p class="price">От 5000 ₽</p>
+            <a class="catalog-card-more" href="#">Подробнее</a>
+            <button class="button favorites-hotels-button" type="button">В избранном</button>
+            <p class="stars">
+              <span class="visually-hidden">4 звезды</span>
+            </p>
+            <p class="rating">Рейтинг: 9,2</p>
+          </li>
+          <li class="catalog-item">
+            <a class="catalog-card" href="#" tabindex="-1">
+              <img class="card-hotel-img" src="catalog-3.jpg" alt="Гостиница Desert Quail Inn">
+            </a>
+            <a class="catalog-card" href="#">
+              <h3 class="catalog-card-title">Desert Quail Inn</h3>
+            </a>
+            <p class="type-accommodation">Гостиница</p>
+            <p class="price">От 2500 ₽</p>
+            <a class="catalog-card-more" href="#">Подробнее</a>
+            <button class="button favorites-hotels-button" type="button">В избранное</button>
+            <p class="stars">
+              <span class="visually-hidden">3 звезды</span>
+            </p>
+            <p class="rating">Рейтинг: 6,9</p>
+          </li>
+          <li class="catalog-item">
+            <a class="catalog-card" href="#" tabindex="-1">
+              <img class="card-hotel-img" src="catalog-4.jpg" alt="Гостиница GreenTree Inn">
+            </a>
+            <a class="catalog-card" href="#">
+              <h3 class="catalog-card-title">GreenTree Inn</h3>
+            </a>
+            <p class="type-accommodation">Гостиница</p>
+            <p class="price">От 1500 ₽</p>
+            <a class="catalog-card-more" href="#">Подробнее</a>
+            <button class="button favorites-hotels-button" type="button">В избранное</button>
+            <p class="stars">
+              <span class="visually-hidden">2 звезды</span>
+            </p>
+            <p class="rating">Рейтинг: 5,0</p>
+          </li>
+        </ul>
+        <nav class="pagination">
+        <ul class="pagination-list">
+          <li class="pagination-item">
+            <a class="pagination-link pagination-current">1</a>
+          </li>
+          <li class="pagination-item">
+            <a class="pagination-link" href="#">2</a>
+          </li>
+          <li class="pagination-item">
+            <a class="pagination-link" href="#">3</a>
+          </li>
+          <li class="pagination-item">
+            <a class="pagination-link" href="#">4</a>
+          </li>
+          <li class="pagination-item">
+            <a class="pagination-link" href="#">...</a>
+          </li>
+          <li class="pagination-item">
+            <a class="pagination-link" href="#">10</a>
+          </li>
+        </ul>
+        </nav>
+      </section>
+      <section class="subscribe">
+        <h2 class="subscribe-title">Подпишитесь на рассылку</h2>
+        <p class="subscribe-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
+        <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
+          <label class="visually-hidden" for="subscribe-email">Укажите e-mail</label>
+          <input type="email" id="subscribe-email" name="user-email" placeholder="Ваш e-mail">
+          <button class="button subscribe-button" type="submit">Подписаться</button>
+        </form>
+      </section>
+    </main>
+    <footer class="page-footer">
+      <ul class="social-list">
+        <li class="social-item">
+          <a class="social-logo" href="#">
+            <span class="visually-hidden">В контакте</span>
+          </a>
+        </li>
+        <li class="social-item">
+          <a class="social-logo" href="#">
+            <span class="visually-hidden">Телеграм</span>
+          </a>
+        </li>
+        <li class="social-item">
+          <a class="social-logo" href="#">
+            <span class="visually-hidden">Ютуб</span>
+          </a>
+        </li>
+      </ul>
+      <address class="contacts">
+        <a class="contacts-phone" href="tel:+78128121212">+7 (812) 812-12-12</a>
+      </address>
+      <a class="author-logo" href="https://htmlacademy.ru">
+        <img class="htmlacademy_logo" src="author_logo.svg" alt="Перейти на сайт HTML Academy">
+      </a>
+    </footer>
+  </body>
+
+</html>
